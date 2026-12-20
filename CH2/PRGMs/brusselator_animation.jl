@@ -1,3 +1,7 @@
+"""
+Code pour l'annimation du  cycle limite d'un Brusselator
+"""
+
 using DifferentialEquations, Plots
 
 Base.@kwdef mutable struct Brusselator
