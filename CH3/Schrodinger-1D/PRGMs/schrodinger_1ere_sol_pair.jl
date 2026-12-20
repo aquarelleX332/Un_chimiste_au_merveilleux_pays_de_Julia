@@ -22,4 +22,4 @@ sol = solve(prob, DPRKN6())
 #Plot
 plot(sol, vars=[2], linewidth=2, xaxis = "x (u.a)", yaxis = "ψ(x)",
                         framestyle = :box, label = "1ère sol. paire")
-savefig("/home/aquarelle/schrodinger_1D_prem_sol_paire.pdf")
+savefig("$HOME/Julia/CH3/Schrodinger-1D/schrodinger_1D_prem_sol_paire.pdf")
