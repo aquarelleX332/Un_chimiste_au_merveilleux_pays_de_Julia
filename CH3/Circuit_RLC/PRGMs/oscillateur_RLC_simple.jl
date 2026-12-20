@@ -24,4 +24,4 @@ sol = solve(prob,Tsit5())
 
 # plot
 plot(sol,linewidth=2,title ="Circuit RLC", xaxis = "Temps", yaxis = "Amplitude", label = ["I" "dI"])
-savefig("$HOME/CH3/circuit_RLC_amorti.pdf")
+savefig("$HOME/Julia/CH3/circuit_RLC_amorti.pdf")
