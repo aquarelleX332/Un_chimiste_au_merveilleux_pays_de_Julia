@@ -44,5 +44,5 @@ p = @pgf Axis(
     v3_temps, v3_legend
 )
 
-pgfsave("$HOME/Figures/deux_reactions_consecutives.tex",p)
-pgfsave("$HOME/Figures/deux_reactions_consecutives.pdf",p)
+pgfsave("$HOME/CH1/Figures/deux_reactions_consecutives.tex",p)
+pgfsave("$HOME/CH1/Figures/deux_reactions_consecutives.pdf",p)
