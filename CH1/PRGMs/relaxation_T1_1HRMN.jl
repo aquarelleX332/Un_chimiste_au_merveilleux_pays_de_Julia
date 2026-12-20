@@ -1,3 +1,4 @@
+
 using DifferentialEquations
 using Plots
 
@@ -13,4 +14,4 @@ solution = solve(probleme, Tsit5(), reltol=1e-8, abstol=1e-8)
 
 plot(solution)
 plot!(solution.t, t->1.0-(2.0*exp(-t/t1)))
-savefig("$HOME/CH1/relaxation_T1-1HRMN_2.pdf")
+savefig("$HOME/CH1/PRGMs/relaxation_T1-1HRMN_2.pdf")
