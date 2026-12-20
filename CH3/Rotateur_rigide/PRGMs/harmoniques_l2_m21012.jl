@@ -1,3 +1,8 @@
+"""
+Ce code utilise SphéricalHarmonics pour calculer le cas d'un rotateur
+avec l = 2 et m = -2, -1, 0, 1, 2
+"""
+
 using SphericalHarmonics, Plots, LaTeXStrings
 
 # ------------------------------------------------------------
