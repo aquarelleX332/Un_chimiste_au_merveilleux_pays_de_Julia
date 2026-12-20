@@ -1,5 +1,10 @@
-# Fetch required packages.
-using Catalyst, OrdinaryDiffEq, Plots, Latexify, Catlab
+"""
+Illustration de l'usage élémentaire de Catalyst.jl
+Cas de la cinétique de Michaelis-Menten
+"""
+
+
+using Catalyst, OrdinaryDiffEq, Plots, Latexify
 
 # Création du modèle.
 model = @reaction_network begin
@@ -20,7 +25,8 @@ g = Graph(model)
 
 # Simulate ODE and plot results.
 sol = solve(ode)
+
 plot(sol; lw = 5)
 xlabel!("temps (u.a.)")
 ylabel!("Concentration (u.a.)")
-#savefig("/home/aquarelle/Mes_Documents/PRGM/Julia/A_chemist_in_Julia-s-Wonderland_multi_doc/CH2/Figures/Michaelis-Menten/Michaelis-Menten.pdf")
+savefig("$HOME/Julia/CH2/Figures/Michaelis-Menten/Michaelis-Menten.pdf")
