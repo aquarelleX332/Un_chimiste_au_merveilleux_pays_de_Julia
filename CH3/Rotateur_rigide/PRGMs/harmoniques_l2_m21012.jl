@@ -1,6 +1,7 @@
 """
-Ce code utilise SphéricalHarmonics pour calculer le cas d'un rotateur
-avec l = 2 et m = -2, -1, 0, 1, 2
+Ce code utilise SphéricalHarmonics pour calculer les lobes
+dans le cas d'un rotateur avec l = 2 et m = -2, -1, 0, 1, 2
+Le PRGM harmoniques_l3_m3210123.jl est un exercice supplémentaire
 """
 
 using SphericalHarmonics, Plots, LaTeXStrings
