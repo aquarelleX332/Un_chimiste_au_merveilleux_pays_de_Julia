@@ -1,3 +1,9 @@
+"""
+Calcul de l'évolution des [X] et [Y] en fonction du temps
+Cas d'un brusselator avec k1 = k2 = k3 = k4 =1 avec [B] = 3 et [A] = 1
+Condition sinitiales: [X]0 = [Y]0 = 1
+"""
+
 using DifferentialEquations, PGFPlotsX, LaTeXStrings
 
 function brusselator!(du,u,p,t)
@@ -33,5 +39,5 @@ p = @pgf Axis(
     v2_temps, v2_legend
 )
 
-pgfsave("/home/aquarelle/Julia/CH2/brusselator2.tex", p)
-pgfsave("/home/aquarelle/Julia/CH2/brusselator2.pdf", p)
+pgfsave("$HOME/Julia/CH2/Figures/brusselator2.tex", p)
+pgfsave("$HOME/Julia/CH2/Figures/brusselator2.pdf", p)
