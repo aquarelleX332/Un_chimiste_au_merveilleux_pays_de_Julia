@@ -74,10 +74,10 @@ p  = Dict(m => plot_lobe(Yl[m], theta, phi, l, m, lim, cmax) for m in -l:l)
 outdir = @__DIR__
 
 plot(p[0]; size = (500, 500), dpi = 150)   # 500 × 500 = taille d'un panneau des figures en paires
-savefig(joinpath(outdir, "harmoniques_l2_m0.png"))
+savefig(joinpath(outdir, "$HOME/JUlia/CH3/Rotateur_Rigide/harmoniques_l2_m0.png"))
 
 plot(p[-1], p[1]; layout = (1, 2), size = (1000, 500), dpi = 150)
-savefig(joinpath(outdir, "harmoniques_l2_m-1m1.png"))
+savefig(joinpath(outdir, "$HOME/JUlia/CH3/Rotateur_Rigide/harmoniques_l2_m-1m1.png"))
 
 plot(p[-2], p[2]; layout = (1, 2), size = (1000, 500), dpi = 150)
-savefig(joinpath(outdir, "harmoniques_l2_m-2m2.png"))
+savefig(joinpath(outdir, "$HOME/JUlia/CH3/Rotateur_Rigide/harmoniques_l2_m-2m2.png"))
