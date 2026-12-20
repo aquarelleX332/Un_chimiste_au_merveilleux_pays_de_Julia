@@ -1,8 +1,10 @@
-#du/dt=-ku cinétique de décomposition thermique de l'éthane
-#solution analytique u=u0*exp(-kt)
-#condition initiale u0=1
-#échelle de temps réduite pour graphique à 0-10
-# => k_modif=k*1000
+"""
+du/dt=-ku cinétique de décomposition thermique de l'éthane
+solution analytique u=u0*exp(-kt)
+condition initiale u0=1
+échelle de temps réduite pour graphique à 0-10
+ => k_modif=k*1000
+"""
 
 using DifferentialEquations
 using PGFPlotsX
