@@ -1,5 +1,8 @@
-« Un chimiste au merveilleux pays de Julia » est un livre organisé en 3 parties. Le livre est soumis au droit d'auteur. 
-Les programmes sont sous licence Creative Commons (CC BY-NC-SA 3.0 FR ; Attribution - Pas d’Utilisation Commerciale - Partage dans les mêmes conditions 3.0 FR)
+« Un chimiste au merveilleux pays de Julia » est un livre organisé en 3 parties soumis au droit d'auteur.\
+Les programmes et les figures sont sous licence Creative Commons (CC BY-NC-SA 3.0 FR ;\
+Attribution - Pas d’Utilisation Commerciale - Partage dans les mêmes conditions 3.0 FR)\
+Citation pour les figures dans les publications en français: « Avec l'autorisation de T. Lepoint »\
+Citation for figures in english publications: "By courtesy of T. Lepoint"
 
 <hr>
 
