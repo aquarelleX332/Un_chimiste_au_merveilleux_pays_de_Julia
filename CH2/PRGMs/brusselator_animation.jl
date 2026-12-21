@@ -1,4 +1,4 @@
-/* deux_reactions_consecutives_PGFPlotsX.jl */
+/* brusselator_animation.jl */
 /* Copyright (C) 2026 Thierry Lepoint */
 /*
 * Ce programme est un logiciel libre : vous pouvez le redistribuer
