@@ -1,3 +1,12 @@
+/* deux_reactions_consecutives_PGFPlotsX.jl */
+/* Copyright (C) 2026 Thierry Lepoint */
+/*
+* Ce programme est un logiciel libre : vous pouvez le redistribuer
+* et/ou le modifier sous les termes de la licence GNU General Public
+* License publiée par la Free Software Foundation, soit la version 3
+* de la Licence, soit (à votre choix) toute version ultérieure.
+*/
+
 """
 Calcul de l'évolution des [X] et [Y] en fonction du temps
 Cas d'un brusselator avec k1 = k2 = k3 = k4 =1 avec [B] = 3 et [A] = 1
