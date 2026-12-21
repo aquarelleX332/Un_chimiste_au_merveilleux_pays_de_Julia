@@ -1,3 +1,12 @@
+/* deux_reactions_consecutives_PGFPlotsX.jl */
+/* Copyright (C) 2026 Thierry Lepoint */
+/*
+* Ce programme est un logiciel libre : vous pouvez le redistribuer
+* et/ou le modifier sous les termes de la licence GNU General Public
+* License publiée par la Free Software Foundation, soit la version 3
+* de la Licence, soit (à votre choix) toute version ultérieure.
+*/
+
 """
 Code pour l'annimation du  cycle limite d'un Brusselator
 """
