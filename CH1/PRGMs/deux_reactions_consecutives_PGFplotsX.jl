@@ -1,4 +1,4 @@
-/* decomposition_ethane_ordre_1_PGFPlotsX.jl */
+/* deux_reactions_consecutives_PGFPlotsX.jl */
 /* Copyright (C) 2026 Thierry Lepoint */
 /*
 * Ce programme est un logiciel libre : vous pouvez le redistribuer
