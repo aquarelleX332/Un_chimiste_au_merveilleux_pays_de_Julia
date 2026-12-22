@@ -1,3 +1,12 @@
+/* GT_modele_v1.0.jl */
+/* Copyright (C) 2026 Thierry Lepoint */
+/*
+* Ce programme est un logiciel libre : vous pouvez le redistribuer
+* et/ou le modifier sous les termes de la licence GNU General Public
+* License publiée par la Free Software Foundation, soit la version 3
+* de la Licence, soit (à votre choix) toute version ultérieure.
+*/
+
 """
 KMP v45 — chimie COUPLÉE À DEUX SENS (énergie, pression, composition) dans le gaz de la v44
 ═══════════════════════════════════════════════════════════════════════════════════════
