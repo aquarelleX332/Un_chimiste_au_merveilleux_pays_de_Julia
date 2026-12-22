@@ -1,3 +1,13 @@
+/* GT_données_v1.0.jl */
+/* Copyright (C) 2026 Thierry Lepoint */
+/*
+* Ce programme est un logiciel libre : vous pouvez le redistribuer
+* et/ou le modifier sous les termes de la licence GNU General Public
+* License publiée par la Free Software Foundation, soit la version 3
+* de la Licence, soit (à votre choix) toute version ultérieure.
+*/
+
+
 # ═══════════════════════════════════════════════════════════════════════
 # data_v43.jl — Constantes, thermodynamique, transport et grille pour KMP v43
 # = data_v42.jl + (i) jeu « SS » à T0 = 298.15 K (Pv0, μ, σ de l'eau à 25 °C),
