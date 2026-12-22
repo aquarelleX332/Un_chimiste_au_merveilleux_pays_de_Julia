@@ -1,4 +1,4 @@
-/* decomposition_ethane_ordre_1_PGFPlotsX.jl */
+/* schrodinger_3eme_sol_pair.jl */
 /* Copyright (C) 2026 Thierry Lepoint */
 /*
 * Ce programme est un logiciel libre : vous pouvez le redistribuer
