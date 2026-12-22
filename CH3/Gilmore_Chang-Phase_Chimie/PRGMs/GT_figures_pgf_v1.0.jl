@@ -1,4 +1,4 @@
-/* oscillateur_RLC_simple.jl */
+/* GT_figures_pgf_v1.0.jl */
 /* Copyright (C) 2026 Thierry Lepoint */
 /*
 * Ce programme est un logiciel libre : vous pouvez le redistribuer
