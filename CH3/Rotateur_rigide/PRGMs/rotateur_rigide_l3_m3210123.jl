@@ -1,4 +1,4 @@
-/* decomposition_ethane_ordre_1_PGFPlotsX.jl */
+/* rotateur_rigide_l3_m32123.jl */
 /* Copyright (C) 2026 Thierry Lepoint */
 /*
 * Ce programme est un logiciel libre : vous pouvez le redistribuer
