@@ -1,4 +1,4 @@
-/* decomposition_ethane_ordre_1_PGFPlotsX.jl */
+/* harmoniques_l2lm21012.jl */
 /* Copyright (C) 2026 Thierry Lepoint */
 /*
 * Ce programme est un logiciel libre : vous pouvez le redistribuer
